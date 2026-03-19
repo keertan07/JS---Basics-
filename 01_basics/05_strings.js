@@ -12,3 +12,5 @@ console.log(gamename.__proto_); // it is an object and it has properties and met
 
 //some methods of prototype
 console.log(gamename.length);
+console.log(gamename.toUpperCase);
+
