@@ -73,6 +73,8 @@ const {courseInstructor: instructor} = course
 // console.log(courseInstructor);
 console.log(instructor);
 
+
+//API in json format . jspn=javascript object notation
 // {
 //     "name": "hitesh",
 //     "coursename": "js in hindi",
